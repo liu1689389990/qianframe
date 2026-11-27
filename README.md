@@ -2,7 +2,8 @@
 
 静态站点，部署于 GitHub Pages：https://liu1689389990.github.io/qianframe/
 
-- `index.html`：全站自包含页面（内联 CSS/JS），v2 编辑台风格重设计
+- `index.html`：全站自包含页面（内联 CSS/JS），v2 编辑台风格重设计；含可暂停/播放/拖进度/静音/全屏的案例播放器
+- `data/cases.json`：案例清单（标题、描述、标签、视频、封面）；新增案例只需在此追加一条
 - `favicon.ico` / `og-image.png`：品牌标识与分享图
 - `media/bg/flow-loop.mp4` + `.jpg`：用户提供的《浪里条·大肥鱼》片段，已去除左上角 RunningHub AI 水印，960×536 / 15 秒；背景层轻微压暗，预览窗内原画播放
 - `download/installer.json`：版本 / 大小 / SHA-256 数据接口

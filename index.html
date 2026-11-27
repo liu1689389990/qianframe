@@ -81,6 +81,9 @@ body{font-family:var(--sans);color:var(--ink);background:var(--bg);overflow-x:hi
 .mon-top .dots i:first-child{background:#ff6b6b}.mon-top .dots i:nth-child(2){background:#f0c86a}.mon-top .dots i:last-child{background:#4ce0a8}
 .mon-top .file{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .mon-top .live{margin-left:auto;color:#ff7a86}
+.mon-btn{margin-left:10px;width:26px;height:26px;flex:none;border:1px solid var(--line2);border-radius:7px;background:rgba(255,255,255,.06);color:var(--ink);cursor:pointer;font-size:11px;display:grid;place-items:center;transition:.2s}
+.mon-btn:hover{border-color:var(--cyn);color:var(--cyn)}
+.monitor.paused .mon-screen .bar i{animation-play-state:paused}
 .mon-screen{position:relative;aspect-ratio:16/9;border-radius:9px;overflow:hidden;background:#05060f}
 .mon-screen video{width:100%;height:100%;object-fit:cover;display:block}
 .mon-screen:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,6,15,.34),transparent 30%,transparent 68%,rgba(5,6,15,.5));pointer-events:none}
@@ -220,6 +223,32 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
 .foot a{color:var(--mut);text-decoration:none}
 .foot a:hover{color:#fff}
 
+/* case player */
+.case-player{border:1px solid var(--line2);border-radius:20px;overflow:hidden;background:rgba(9,11,23,.86);box-shadow:0 28px 70px rgba(0,0,0,.45)}
+.cp-stage{position:relative;aspect-ratio:16/9;background:#05060f;overflow:hidden}
+.cp-stage video{width:100%;height:100%;object-fit:contain;display:block;background:#05060f;cursor:pointer}
+.cp-big{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(6,7,14,.62);backdrop-filter:blur(8px);color:#fff;font-size:24px;cursor:pointer;display:grid;place-items:center;transition:.2s;z-index:3}
+.cp-big:hover{background:var(--grad);color:#070814;border-color:transparent;transform:translate(-50%,-50%) scale(1.06)}
+.cp-big.hide{opacity:0;pointer-events:none}
+.cp-controls{position:absolute;left:0;right:0;bottom:0;z-index:3;display:flex;align-items:center;gap:12px;padding:14px 16px;background:linear-gradient(transparent,rgba(5,6,15,.92))}
+.cp-controls button{width:32px;height:32px;flex:none;border:1px solid var(--line2);border-radius:8px;background:rgba(6,7,14,.72);color:#fff;cursor:pointer;font-size:13px;display:grid;place-items:center;transition:.2s}
+.cp-controls button:hover{border-color:var(--cyn);color:var(--cyn)}
+.cp-time{font:11px var(--mono);color:#dbe2ff;white-space:nowrap}
+.cp-seek{flex:1;min-width:70px;height:4px;appearance:none;-webkit-appearance:none;background:rgba(255,255,255,.22);border-radius:4px;outline:none;cursor:pointer}
+.cp-seek::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:12px;height:12px;border-radius:50%;background:var(--cyn);box-shadow:0 0 10px var(--cyn)}
+.cp-seek::-moz-range-thumb{width:12px;height:12px;border:none;border-radius:50%;background:var(--cyn)}
+.cp-head{padding:18px 22px;border-top:1px solid var(--line);display:flex;align-items:flex-start;gap:18px}
+.cp-head h3{font-size:19px;font-weight:800}
+.cp-head p{color:var(--mut);font-size:13px;margin-top:6px;line-height:1.7}
+.cp-head .cnt{margin-left:auto;font:10px var(--mono);letter-spacing:.14em;color:var(--cyn);white-space:nowrap;border:1px solid rgba(47,216,255,.35);border-radius:6px;padding:6px 9px}
+.case-strip{display:flex;gap:12px;overflow-x:auto;padding:16px 2px 6px;scrollbar-width:thin}
+.case-item{flex:none;width:186px;text-align:left;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:8px;color:var(--ink);cursor:pointer;transition:.2s}
+.case-item:hover{border-color:rgba(47,216,255,.5);transform:translateY(-2px)}
+.case-item.active{border-color:var(--cyn);box-shadow:0 0 0 1px rgba(47,216,255,.25)}
+.case-item img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:7px;display:block;background:#0a0d1d}
+.case-item span{display:block;font:11px var(--mono);color:var(--mut);margin-top:8px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.case-item em{display:block;font:9px var(--mono);color:var(--dim);font-style:normal;margin-top:3px;letter-spacing:.1em}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(22px);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.7,.3,1)}
 .rv.on{opacity:1;transform:none}
@@ -287,12 +316,13 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
     </a>
     <button class="burger" id="burger" aria-label="菜单">☰</button>
     <div class="nav-links" id="navLinks">
-      <a href="#features"><i>01</i>能力</a>
-      <a href="#pipeline"><i>02</i>流水线</a>
-      <a href="#workflow"><i>03</i>工作流</a>
-      <a href="#download"><i>04</i>下载</a>
-      <a href="#activate"><i>05</i>激活</a>
-      <a href="#faq"><i>06</i>常见问题</a>
+      <a href="#pipeline"><i>01</i>流水线</a>
+      <a href="#features"><i>02</i>能力</a>
+      <a href="#cases"><i>03</i>案例</a>
+      <a href="#workflow"><i>04</i>工作流</a>
+      <a href="#download"><i>05</i>下载</a>
+      <a href="#activate"><i>06</i>激活</a>
+      <a href="#faq"><i>07</i>常见问题</a>
     </div>
     <a class="btn btn-p btn-sm nav-cta" id="navVer" href="#download">下载 v1.1.174</a>
   </div>
@@ -311,7 +341,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
     <div class="meta">WINDOWS 10 / 11 · 64-BIT · 约 <b id="dl-size">283</b> MB · 内置自动更新</div>
   </div>
   <div class="monitor rv rv-1">
-    <div class="mon-top"><span class="dots"><i></i><i></i><i></i></span><span class="file">RENDER_PREVIEW / SHOT_012.mov</span><span class="live">● LIVE</span></div>
+    <div class="mon-top"><span class="dots"><i></i><i></i><i></i></span><span class="file">RENDER_PREVIEW / SHOT_012.mov</span><span class="live">● LIVE</span><button class="mon-btn" id="monToggle" aria-label="暂停">❚❚</button></div>
     <div class="mon-screen">
       <video src="media/bg/flow-loop.mp4?v=2" poster="media/bg/flow-loop.jpg?v=2" autoplay loop playsinline muted preload="metadata"></video>
       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
@@ -367,9 +397,33 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
   </div>
 </section>
 
+<section class="sec" id="cases" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head rv"><div class="idx">03 / SHOWCASE</div><h2>案例库，逐段回看</h2><p>播放、暂停、拖动进度条，逐帧对照分镜与成片。案例清单由数据驱动，新增案例只需丢入视频与封面。</p></div>
+    <div class="case-player rv">
+      <div class="cp-stage">
+        <video id="caseVideo" playsinline preload="metadata" muted></video>
+        <button class="cp-big" id="cpBig" aria-label="播放">▶</button>
+        <div class="cp-controls">
+          <button id="cpToggle" aria-label="播放/暂停">▶</button>
+          <span class="cp-time" id="cpTime">00:00 / 00:00</span>
+          <input class="cp-seek" id="cpSeek" type="range" min="0" max="100" value="0" step="0.1" aria-label="进度">
+          <button id="cpMute" aria-label="静音">🔇</button>
+          <button id="cpFull" aria-label="全屏">⛶</button>
+        </div>
+      </div>
+      <div class="cp-head">
+        <div><h3 id="cpTitle">案例加载中…</h3><p id="cpDesc"></p></div>
+        <span class="cnt" id="cpTag">CASE 01</span>
+      </div>
+    </div>
+    <div class="case-strip" id="caseStrip"></div>
+  </div>
+</section>
+
 <section class="sec" id="workflow" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><div class="idx">03 / WORKFLOW</div><h2>六步，从想法到成片</h2><p>每步都有结果落库、可回看、可重试，任何一步都不会把你钉在界面上干等。</p></div>
+    <div class="sec-head rv"><div class="idx">04 / WORKFLOW</div><h2>六步，从想法到成片</h2><p>每步都有结果落库、可回看、可重试，任何一步都不会把你钉在界面上干等。</p></div>
     <div class="flow rv rv-1">
       <div class="fstep"><span class="n">01</span><b>导入剧本</b><small>粘贴剧情文本，自动拆集拆段</small></div>
       <div class="fstep"><span class="n">02</span><b>AI 分镜</b><small>导演规则生成镜号、站位、转场</small></div>
@@ -402,7 +456,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
 
 <section class="sec" id="download">
   <div class="wrap">
-    <div class="sec-head rv"><div class="idx">04 / DOWNLOAD</div><h2>下载幕成</h2><p>Windows 桌面版 · 安装后内置自动更新，始终跟随最新版本。</p></div>
+    <div class="sec-head rv"><div class="idx">05 / DOWNLOAD</div><h2>下载幕成</h2><p>Windows 桌面版 · 安装后内置自动更新，始终跟随最新版本。</p></div>
     <div class="alert rv">
       <b>打不开软件？</b>如果打开时提示“软件文件不完整或版本不匹配”（错误码 E108），是升级时旧文件没清干净，不是你的电脑问题，项目和激活都不会丢。<br>
       <b>更新后项目/成片看不见？</b>文件没有被删掉，更新前会自动备份到数据目录的 <b>data\backup\src_…</b> 文件夹里。先别急着重做，把微信号发给客服，我们帮你放回去；也可以到「设置 → 数据目录」点「找回旧项目」看看是不是目录指错了。<br>
@@ -436,7 +490,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
 
 <section class="sec" id="activate" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><div class="idx">05 / ACTIVATION</div><h2>三步完成激活</h2><p>激活一次，主软件与小游戏同时生效；管理员确认后自动进入，无需重复输入。</p></div>
+    <div class="sec-head rv"><div class="idx">06 / ACTIVATION</div><h2>三步完成激活</h2><p>激活一次，主软件与小游戏同时生效；管理员确认后自动进入，无需重复输入。</p></div>
     <div class="act-grid">
       <div class="act rv"><div class="step">01</div><div class="big">💳</div><h4>填写激活码</h4><p>启动软件，在激活窗口输入你获得的激活码，并填写你的微信号（用于管理员确认与账号管理）。</p></div>
       <div class="act rv rv-1"><div class="step">02</div><div class="big">💬</div><h4>私信管理员</h4><p>添加管理员微信，把激活码发过去，说明申请激活。确认通过后立即生效。</p><div class="wechat" onclick="copyWx(this)" title="点击复制微信号">✚ sout_xyc</div></div>
@@ -447,7 +501,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 40px;margin-top:30px}
 
 <section class="sec" id="faq" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><div class="idx">06 / FAQ</div><h2>常见问题</h2></div>
+    <div class="sec-head rv"><div class="idx">07 / FAQ</div><h2>常见问题</h2></div>
     <div class="faq rv">
       <details open><summary data-n="01">我的电脑需要什么配置？</summary><div class="a">Windows 10 / 11 64 位系统，8GB 以上内存即可流畅使用。视频生成在云端算力（仙宫云 / AutoDL）执行，本地只负责流程编排、资产管理与成片回传，不占用本地显卡。</div></details>
       <details><summary data-n="02">如何获取激活码？如何激活？</summary><div class="a">联系管理员获取激活码。打开软件后在激活窗口输入激活码并填写你的微信号，然后加微信 <b>sout_xyc</b> 私信激活。管理员确认后自动生效，激活一次主软件与小游戏同时可用。</div></details>
@@ -481,9 +535,16 @@ document.querySelectorAll(".rv").forEach(el=>io.observe(el));
 const steps=[...document.querySelectorAll(".tl-step")];let si=0;
 setInterval(()=>{steps.forEach((s,i)=>s.classList.toggle("on",i===si));si=(si+1)%steps.length;},1400);
 
+/* hero preview: pause / play */
+const mv=document.querySelector(".mon-screen video"), mt=$("#monToggle"), mon=$(".monitor");
+let monPlaying=true;
+function setMon(p){monPlaying=p;p?mv.play().catch(()=>{}):mv.pause();mt.textContent=p?"❚❚":"▶";mon.classList.toggle("paused",!p);}
+mt.addEventListener("click",()=>setMon(!monPlaying));
+document.querySelector(".mon-screen").addEventListener("click",()=>setMon(!monPlaying));
+
 /* monitor timecode */
 const tc=$("#tc");let f=0;
-setInterval(()=>{f=(f+1)%3600;
+setInterval(()=>{if(!monPlaying)return;f=(f+1)%3600;
   const mm=String(Math.floor(f/150)%60).padStart(2,"0");
   const ss=String(Math.floor(f/25)%60).padStart(2,"0");
   const ff=String(f%25).padStart(2,"0");
@@ -495,6 +556,37 @@ window.addEventListener("scroll",()=>{const h=document.documentElement.scrollHei
 /* copy wechat */
 function copyWx(el){navigator.clipboard&&navigator.clipboard.writeText("sout_xyc").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
 function copyWx2(){navigator.clipboard&&navigator.clipboard.writeText("sout_xyc");return false;}
+
+/* case player: data/cases.json drives the strip and the player */
+const cv=$("#caseVideo"), cpBig=$("#cpBig"), cpToggle=$("#cpToggle"), cpSeek=$("#cpSeek"), cpTime=$("#cpTime"), cpMute=$("#cpMute"), cpFull=$("#cpFull"), strip=$("#caseStrip");
+let cases=[], ci=0;
+const fmt=s=>{if(!isFinite(s))s=0;return String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0");};
+function syncCp(){const playing=!cv.paused;cpBig.classList.toggle("hide",playing);cpToggle.textContent=playing?"❚❚":"▶";}
+function toggleCp(){if(cv.paused)cv.play().catch(()=>{});else cv.pause();}
+cpBig.addEventListener("click",toggleCp);cpToggle.addEventListener("click",toggleCp);cv.addEventListener("click",toggleCp);
+cv.addEventListener("play",syncCp);cv.addEventListener("pause",syncCp);cv.addEventListener("ended",syncCp);
+cv.addEventListener("loadedmetadata",()=>{cpTime.textContent="00:00 / "+fmt(cv.duration);});
+cv.addEventListener("timeupdate",()=>{cpSeek.value=cv.duration?cv.currentTime/cv.duration*100:0;cpTime.textContent=fmt(cv.currentTime)+" / "+fmt(cv.duration);});
+cpSeek.addEventListener("input",()=>{if(cv.duration)cv.currentTime=cpSeek.value/100*cv.duration;});
+cpMute.addEventListener("click",()=>{cv.muted=!cv.muted;cpMute.textContent=cv.muted?"🔇":"🔊";});
+cpFull.addEventListener("click",()=>{const el=$(".cp-stage");if(el.requestFullscreen)el.requestFullscreen();});
+function selectCase(i){if(!cases.length)return;ci=i;const c=cases[i];
+  cv.poster=c.poster||"";cv.src=c.video;
+  $("#cpTitle").textContent=c.title;$("#cpDesc").textContent=c.desc||"";$("#cpTag").textContent=c.tag||("CASE "+String(i+1).padStart(2,"0"));
+  document.querySelectorAll(".case-item").forEach((b,k)=>b.classList.toggle("active",k===i));
+  cv.load();cv.play().catch(()=>{});syncCp();}
+fetch("data/cases.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
+  const list=(d&&d.cases)||[];if(!list.length)return;cases=list;
+  strip.replaceChildren();
+  list.forEach((c,i)=>{
+    const b=document.createElement("button");b.className="case-item"+(i===0?" active":"");b.dataset.i=i;
+    const img=document.createElement("img");img.src=c.poster||"";img.alt="";b.appendChild(img);
+    const t=document.createElement("span");t.textContent=c.title;b.appendChild(t);
+    const e=document.createElement("em");e.textContent=c.tag||("CASE "+String(i+1).padStart(2,"0"));b.appendChild(e);
+    b.addEventListener("click",()=>selectCase(i));strip.appendChild(b);
+  });
+  selectCase(0);
+}).catch(()=>{});
 
 /* installer metadata (falls back to the inline values if unavailable) */
 fetch("download/installer.json",{cache:"no-store"})
