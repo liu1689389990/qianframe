@@ -230,6 +230,8 @@ body.theater-open{overflow:hidden}
 .act p{color:var(--mut);font-size:13px;line-height:1.8}
 .wechat{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:8px 14px;border-radius:3px;background:rgba(87,224,172,.1);border:1px solid rgba(87,224,172,.42);color:var(--grn);font:700 14px var(--mono);cursor:pointer;transition:.2s;user-select:all}
 .wechat:hover{background:rgba(87,224,172,.2)}
+.wechat.qq{background:rgba(67,220,255,.1);border-color:rgba(67,220,255,.42);color:var(--cyn)}
+.wechat.qq:hover{background:rgba(67,220,255,.2)}
 
 /* faq */
 .faq{max-width:900px;margin:0 auto;border-top:1px solid var(--line)}
@@ -444,7 +446,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
           <div><span>VERSION</span><b id="specVer">v1.1.174</b></div>
           <div><span>INSTALLER SIZE</span><b id="size">289.7 MB</b></div>
           <div><span>PORTABLE ZIP</span><b id="zipSize">308.6 MB</b></div>
-          <div><span>LICENSE</span><b>激活码 + 微信号 sout_xyc</b></div>
+          <div><span>CONTACT</span><b>微信 li234liu · QQ 1689389990</b></div>
         </div>
         <div class="dl-actions">
           <a class="btn btn-p btn-lg" id="dlBtn" href="https://qianframe.com/download/H3StudioSetup-1.1.174.exe" download="">⬇ 下载安装程序</a>
@@ -452,7 +454,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
           <a class="btn btn-g btn-lg" href="#activate">激活指南</a>
         </div>
         <div class="sha"><b>SHA-256</b><span id="sha">52443a651cb2941f0ca132931331a1898c1ea600730ec1601eab4f45aa06a04e</span></div>
-        <div class="dl-note"><b>安装说明：</b>双击运行安装程序，默认装到 <b>C:\Program Files\H3Studio</b>，可自选目录；装过老版本会覆盖升级，项目、设置、激活状态保留。首次启动输入激活码与微信号，加微信 <b>sout_xyc</b> 私信激活。<br><b>免安装版：</b>解压 zip 后运行 <b>H3Studio.exe</b>（Mac 双击「启动Mac.command」）。<br><b>下载线路：</b>优先香港直连，打不开可点 <a href="https://qianframe.com/download/H3StudioSetup.exe">备用线路</a> 或 <a href="https://qianframe.com/download/H3StudioPortable.zip">备用 zip</a>。</div>
+        <div class="dl-note"><b>安装说明：</b>双击运行安装程序，默认装到 <b>C:\Program Files\H3Studio</b>，可自选目录；装过老版本会覆盖升级，项目、设置、激活状态保留。首次启动输入激活码与微信号，加微信 <b>li234liu</b> 私信激活。<br><b>免安装版：</b>解压 zip 后运行 <b>H3Studio.exe</b>（Mac 双击「启动Mac.command」）。<br><b>下载线路：</b>优先香港直连，打不开可点 <a href="https://qianframe.com/download/H3StudioSetup.exe">备用线路</a> 或 <a href="https://qianframe.com/download/H3StudioPortable.zip">备用 zip</a>。</div>
       </div>
     </div>
   </div>
@@ -463,7 +465,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
     <div class="sec-head rv"><span class="big-n">06</span><h2>三步完成激活</h2><p>激活一次，主软件与小游戏同时生效。</p></div>
     <div class="act-grid">
       <div class="act rv"><div class="step">壹</div><div class="big">💳</div><h4>填写激活码</h4><p>在激活窗口输入激活码，并填写你的微信号（用于管理员确认与账号管理）。</p></div>
-      <div class="act rv rv-1"><div class="step">贰</div><div class="big">💬</div><h4>私信管理员</h4><p>添加管理员微信，把激活码发过去，说明申请激活。确认通过后立即生效。</p><div class="wechat" onclick="copyWx(this)" title="点击复制微信号">✚ sout_xyc</div></div>
+      <div class="act rv rv-1"><div class="step">贰</div><div class="big">💬</div><h4>私信管理员</h4><p>添加管理员微信，把激活码发过去，说明申请激活。确认通过后立即生效。</p><div class="wechat" onclick="copyWx(this)" title="点击复制微信号">✚ li234liu</div><div class="wechat qq" onclick="copyQQ(this)" title="点击复制QQ号">QQ 1689389990</div></div>
       <div class="act rv rv-2"><div class="step">叁</div><div class="big">🚀</div><h4>自动进入</h4><p>管理员确认后，软件自动完成绑定并进入主界面；小游戏窗口同样自动放行。</p></div>
     </div>
   </div>
@@ -474,7 +476,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
     <div class="sec-head rv"><span class="big-n">07</span><h2>常见问题</h2></div>
     <div class="faq rv">
       <details open><summary data-n="01">我的电脑需要什么配置？</summary><div class="a">Windows 10 / 11 64 位系统，8GB 以上内存即可流畅使用。视频生成在云端算力（仙宫云 / AutoDL）执行，本地只负责流程编排、资产管理与成片回传，不占用本地显卡。</div></details>
-      <details><summary data-n="02">如何获取激活码？如何激活？</summary><div class="a">联系管理员获取激活码。打开软件后在激活窗口输入激活码并填写你的微信号，然后加微信 <b>sout_xyc</b> 私信激活。管理员确认后自动生效。</div></details>
+      <details><summary data-n="02">如何获取激活码？如何激活？</summary><div class="a">联系管理员获取激活码。打开软件后在激活窗口输入激活码并填写你的微信号，然后加微信 <b>li234liu</b> 私信激活。管理员确认后自动生效。</div></details>
       <details><summary data-n="03">我的项目和数据会丢吗？更新会影响吗？</summary><div class="a">不会。所有项目、资产、分镜与成片都保存在本地项目目录；安装程序升级只替换程序文件，不覆盖 data 目录；在线更新同样只替换程序文件。</div></details>
       <details><summary data-n="04">云端生成需要另外付费吗？</summary><div class="a">软件本身通过激活码授权；云端算力（仙宫云 / AutoDL）的消耗由部署方统一管理，具体额度与计费请咨询管理员。</div></details>
       <details><summary data-n="05">更新安全吗？</summary><div class="a">更新只替换程序文件，你的项目、设置与素材都不会被动到。</div></details>
@@ -483,7 +485,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
 </section>
 </main>
 
-<footer><div class="wrap foot"><span>© 2026 幕成 MUCHENG · AI 剧集自动流水线</span><span class="sp"></span><span>激活微信：<a href="#" onclick="copyWx2();return false;">sout_xyc</a></span><a href="#top">回到顶部 ↑</a></div></footer>
+<footer><div class="wrap foot"><span>© 2026 幕成 MUCHENG · AI 剧集自动流水线</span><span class="sp"></span><span>激活微信：<a href="#" onclick="copyWx2();return false;">li234liu</a> · QQ：<a href="#" onclick="copyQQ2();return false;">1689389990</a></span><a href="#top">回到顶部 ↑</a></div></footer>
 <script>
 const $=s=>document.querySelector(s);
 const BASE="https://qianframe.com/download";
@@ -522,8 +524,10 @@ setInterval(()=>{if(!monPlaying)return;f=(f+1)%3600;
 window.addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("#prog").style.width=(h>0?scrollY/h*100:0)+"%";},{passive:true});
 
 /* copy wechat */
-function copyWx(el){navigator.clipboard&&navigator.clipboard.writeText("sout_xyc").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
-function copyWx2(){navigator.clipboard&&navigator.clipboard.writeText("sout_xyc");return false;}
+function copyWx(el){navigator.clipboard&&navigator.clipboard.writeText("li234liu").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
+function copyWx2(){navigator.clipboard&&navigator.clipboard.writeText("li234liu");return false;}
+function copyQQ(el){navigator.clipboard&&navigator.clipboard.writeText("1689389990").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
+function copyQQ2(){navigator.clipboard&&navigator.clipboard.writeText("1689389990");return false;}
 
 /* case player: data/cases.json drives the strip and the player */
 const cv=$("#caseVideo"), cpBig=$("#cpBig"), cpToggle=$("#cpToggle"), cpSeek=$("#cpSeek"), cpTime=$("#cpTime"), cpMute=$("#cpMute"), cpFull=$("#cpFull"), strip=$("#caseStrip");

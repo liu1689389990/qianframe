@@ -9,5 +9,6 @@
 - `media/bg/flow-loop.mp4` + `.jpg`：用户提供的《浪里条·大肥鱼》片段，已去除左上角 RunningHub AI 水印，保留原 AAC 音轨，960×536 / 15 秒；背景层轻微压暗，预览窗内原画播放
 - `download/installer.json`：版本 / 大小 / SHA-256 数据接口
 - 下载按钮指向原站 `qianframe.com/download/` 的真实安装包
+- 联系方式：微信 li234liu，QQ 1689389990（点击可复制）
 
 旧版居中毛玻璃风格的页面与三段仙侠轮播视频已移除。
