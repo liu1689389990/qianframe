@@ -2,8 +2,10 @@
 
 静态站点，部署于 GitHub Pages：https://liu1689389990.github.io/qianframe/
 
-- `index.html`：完整页面（内联 CSS/JS），品牌已换为「幕成 MUCHENG」
-- `favicon.ico` / `og-image.png`：新品牌标识与分享图
-- `media/carousel/`：本地化背景轮播视频与封面
-- `data/carousel.json`、`download/installer.json`：本地化数据接口
+- `index.html`：全站自包含页面（内联 CSS/JS），v2 编辑台风格重设计
+- `favicon.ico` / `og-image.png`：品牌标识与分享图
+- `media/bg/flow-loop.mp4` + `.jpg`：原创生成的 12 秒无缝循环背景视频与封面（深紫青流光）
+- `download/installer.json`：版本 / 大小 / SHA-256 数据接口
 - 下载按钮指向原站 `qianframe.com/download/` 的真实安装包
+
+旧版居中毛玻璃风格的页面与三段仙侠轮播视频已移除。
