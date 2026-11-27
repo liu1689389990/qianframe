@@ -129,6 +129,14 @@ body{font-family:var(--sans);color:var(--ink);background:var(--bg);overflow-x:hi
 .cp-head .cnt{margin-left:auto;font:10px var(--mono);letter-spacing:.16em;color:var(--amb);white-space:nowrap;border:1px solid rgba(233,178,107,.42);border-radius:3px;padding:6px 9px}
 .cp-close{display:none;margin-left:12px;width:32px;height:32px;flex:none;border:1px solid var(--line2);border-radius:3px;background:rgba(255,255,255,.05);color:var(--paper);cursor:pointer;transition:.2s}
 .cp-close:hover{border-color:var(--cyn);color:var(--cyn)}
+.cp-q{position:relative;flex:none}
+.cp-q>button{width:auto;padding:0 10px;font:11px var(--mono);letter-spacing:.08em}
+.cp-qmenu{position:absolute;bottom:42px;right:0;display:none;flex-direction:column;min-width:132px;background:rgba(8,9,14,.97);border:1px solid var(--line2);border-radius:3px;overflow:hidden;z-index:5}
+.cp-qmenu.open{display:flex}
+.cp-qmenu button{width:100%;height:auto;padding:11px 14px;border:none;border-bottom:1px solid var(--line);border-radius:0;background:none;color:var(--mut);font:11px var(--mono);letter-spacing:.06em;cursor:pointer;text-align:left;display:block}
+.cp-qmenu button:last-child{border-bottom:none}
+.cp-qmenu button:hover{color:var(--paper);background:rgba(255,255,255,.06)}
+.cp-qmenu button.on{color:var(--amb)}
 .case-player.theater{position:fixed;inset:5vh 6vw;z-index:100;width:auto;max-width:none;border-radius:4px;background:#05060f;box-shadow:0 0 0 100vmax rgba(3,4,10,.94)}
 .case-player.theater .cp-stage{aspect-ratio:auto;height:calc(100% - 82px)}
 .case-player.theater .cp-head{height:82px;align-items:center}
@@ -354,6 +362,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
           <button id="cpMute" aria-label="静音" title="点击开启声音">🔇</button>
           <button id="cpWide" aria-label="放大" title="放大">⤢</button>
           <button id="cpFull" aria-label="全屏" title="全屏">⛶</button>
+          <div class="cp-q"><button id="cpQuality" aria-label="清晰度" title="清晰度">720P</button><div class="cp-qmenu" id="cpQMenu"><button data-q="360">流畅 360P</button><button data-q="540">标清 540P</button><button data-q="720" class="on">高清 720P</button></div></div>
         </div>
       </div>
       <div class="cp-head"><div><h3 id="cpTitle">案例加载中…</h3><p id="cpDesc"></p></div><span class="cnt" id="cpTag">样片 01</span><button class="cp-close" id="cpClose" aria-label="关闭放大">✕</button></div>
@@ -535,10 +544,25 @@ function closeTheater(){cpPanel.classList.remove("theater");document.body.classL
 $("#cpWide").addEventListener("click",openTheater);
 $("#cpClose").addEventListener("click",closeTheater);
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeTheater();});
+const qBtn=$("#cpQuality"), qMenu=$("#cpQMenu");
+qBtn.addEventListener("click",e=>{e.stopPropagation();qMenu.classList.toggle("open");});
+qMenu.addEventListener("click",e=>{const b=e.target.closest("button[data-q]");if(!b)return;setQuality(b.dataset.q);qMenu.classList.remove("open");});
+document.addEventListener("click",()=>qMenu.classList.remove("open"));
+function setQuality(q){
+  if(!cases.length)return;
+  const c=cases[ci], src=(c.sources&&c.sources[q])||c.video;
+  if(!src)return;
+  const t=cv.currentTime||0, wasPlaying=!cv.paused;
+  cv.src=src;cv.load();
+  cv.addEventListener("loadedmetadata",function once(){cv.removeEventListener("loadedmetadata",once);if(t>0.2)cv.currentTime=Math.min(t,cv.duration||t);if(wasPlaying)cv.play().catch(()=>{});});
+  qBtn.textContent=q+"P";
+  qMenu.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.q===q));
+}
 function selectCase(i){if(!cases.length)return;ci=i;const c=cases[i];
   cv.poster=c.poster||"";cv.src=c.video;
   $("#cpTitle").textContent=c.title;$("#cpDesc").textContent=c.desc||"";$("#cpTag").textContent=c.tag||("CASE "+String(i+1).padStart(2,"0"));
   document.querySelectorAll(".case-item").forEach((b,k)=>b.classList.toggle("active",k===i));
+  qBtn.textContent="720P";qMenu.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.q==="720"));
   cv.load();cv.play().catch(()=>{});syncCp();}
 fetch("data/cases.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>{
   const list=(d&&d.cases)||[];if(!list.length)return;cases=list;

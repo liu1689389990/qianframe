@@ -4,57 +4,97 @@
       "title": "浪里条 · 大肥鱼",
       "desc": "用户提供的样片片段，用于预览角色动作、水流与镜头节奏。",
       "tag": "样片 01",
-      "video": "media/bg/flow-loop.mp4?v=3",
-      "poster": "media/bg/flow-loop.jpg?v=3"
+      "video": "media/bg/flow720.mp4",
+      "poster": "media/bg/flow-loop.jpg?v=3",
+      "sources": {
+        "360": "media/bg/flow360.mp4",
+        "540": "media/bg/flow-loop.mp4?v=3",
+        "720": "media/bg/flow720.mp4"
+      }
     },
     {
       "title": "银发少年 · 夜巷",
       "desc": "都市夜景中的银发少年，霓虹街道与人物近景的镜头衔接。",
       "tag": "样片 02",
-      "video": "media/cases/c02_yeye.mp4",
-      "poster": "media/cases/c02_yeye.jpg"
+      "video": "media/cases/yeye720.mp4",
+      "poster": "media/cases/c02_yeye.jpg",
+      "sources": {
+        "360": "media/cases/yeye360.mp4",
+        "540": "media/cases/c02_yeye.mp4",
+        "720": "media/cases/yeye720.mp4"
+      }
     },
     {
       "title": "电竞少年 · 心动瞬间",
       "desc": "鼠标特写切入人物近景，电竞场景的情绪转折。",
       "tag": "样片 03",
-      "video": "media/cases/c03_esports.mp4",
-      "poster": "media/cases/c03_esports.jpg"
+      "video": "media/cases/esp720.mp4",
+      "poster": "media/cases/c03_esports.jpg",
+      "sources": {
+        "360": "media/cases/esp360.mp4",
+        "540": "media/cases/c03_esports.mp4",
+        "720": "media/cases/esp720.mp4"
+      }
     },
     {
       "title": "地府客服中心",
       "desc": "地府客服中心场景，群像与特效镜头的连续性展示。",
       "tag": "样片 04",
-      "video": "media/cases/c04_difu.mp4",
-      "poster": "media/cases/c04_difu.jpg"
+      "video": "media/cases/difu720.mp4",
+      "poster": "media/cases/c04_difu.jpg",
+      "sources": {
+        "360": "media/cases/difu360.mp4",
+        "540": "media/cases/c04_difu.mp4",
+        "720": "media/cases/difu720.mp4"
+      }
     },
     {
       "title": "LUDIC EXISTENCE",
       "desc": "粉色霓虹风格的妆造短片，人物造型与色调一致性。",
       "tag": "样片 05",
-      "video": "media/cases/c05_ludic.mp4",
-      "poster": "media/cases/c05_ludic.jpg"
+      "video": "media/cases/ludic720.mp4",
+      "poster": "media/cases/c05_ludic.jpg",
+      "sources": {
+        "360": "media/cases/ludic360.mp4",
+        "540": "media/cases/c05_ludic.mp4",
+        "720": "media/cases/ludic720.mp4"
+      }
     },
     {
       "title": "暖灯下的对话",
       "desc": "暖灯台前的日常对话片段，表情与动作的自然度。",
       "tag": "样片 06",
-      "video": "media/cases/c06_coffee.mp4",
-      "poster": "media/cases/c06_coffee.jpg"
+      "video": "media/cases/coffee720.mp4",
+      "poster": "media/cases/c06_coffee.jpg",
+      "sources": {
+        "360": "media/cases/coffee360.mp4",
+        "540": "media/cases/c06_coffee.mp4",
+        "720": "media/cases/coffee720.mp4"
+      }
     },
     {
       "title": "峡谷与柠檬",
       "desc": "峡谷与餐桌上的柠檬特写，光影和材质细节。",
       "tag": "样片 07",
-      "video": "media/cases/c07_lemon.mp4",
-      "poster": "media/cases/c07_lemon.jpg"
+      "video": "media/cases/lemon720.mp4",
+      "poster": "media/cases/c07_lemon.jpg",
+      "sources": {
+        "360": "media/cases/lemon360.mp4",
+        "540": "media/cases/c07_lemon.mp4",
+        "720": "media/cases/lemon720.mp4"
+      }
     },
     {
       "title": "书桌翻页",
       "desc": "书桌翻页与光影变化，静物镜头的稳定性。",
       "tag": "样片 08",
-      "video": "media/cases/c08_desk.mp4",
-      "poster": "media/cases/c08_desk.jpg"
+      "video": "media/cases/desk720.mp4",
+      "poster": "media/cases/c08_desk.jpg",
+      "sources": {
+        "360": "media/cases/desk360.mp4",
+        "540": "media/cases/c08_desk.mp4",
+        "720": "media/cases/desk720.mp4"
+      }
     }
   ]
 }
