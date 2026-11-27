@@ -4,7 +4,7 @@
 
 - `index.html`：全站自包含页面（内联 CSS/JS），v2 编辑台风格重设计
 - `favicon.ico` / `og-image.png`：品牌标识与分享图
-- `media/bg/flow-loop.mp4` + `.jpg`：原创生成的 12 秒无缝循环背景视频与封面（深紫青流光）
+- `media/bg/flow-loop.mp4` + `.jpg`：用户提供的《浪里条·大肥鱼》片段，已去除左上角 RunningHub AI 水印，960×536 / 15 秒；背景层轻微压暗，预览窗内原画播放
 - `download/installer.json`：版本 / 大小 / SHA-256 数据接口
 - 下载按钮指向原站 `qianframe.com/download/` 的真实安装包
 
