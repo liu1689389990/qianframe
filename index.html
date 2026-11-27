@@ -312,7 +312,7 @@ body.theater-open{overflow:hidden}
 </script>
 </head>
 <body>
-<div class="bg-media" aria-hidden="true"><video src="media/bg/flow-loop.mp4?v=2" poster="media/bg/flow-loop.jpg?v=2" autoplay loop playsinline muted preload="auto"></video><div class="bg-veil"></div></div>
+<div class="bg-media" aria-hidden="true"><video src="media/bg/flow-loop.mp4?v=3" poster="media/bg/flow-loop.jpg?v=3" autoplay loop playsinline muted preload="auto"></video><div class="bg-veil"></div></div>
 <div class="grid-lines"></div><div class="grain"></div><div id="prog"></div>
 
 <header class="nav">
@@ -350,7 +350,7 @@ body.theater-open{overflow:hidden}
   <div class="monitor rv rv-1">
     <div class="mon-top"><span class="dots"><i></i><i></i><i></i></span><span class="file">RENDER_PREVIEW / SHOT_012.mov</span><span class="live">● LIVE</span><button class="mon-btn" id="monToggle" aria-label="暂停">❚❚</button><button class="mon-btn" id="monMute" aria-label="静音">🔇</button><button class="mon-btn" id="monWide" aria-label="放大">⤢</button><button class="mon-btn" id="monFull" aria-label="全屏">⛶</button></div>
     <div class="mon-screen">
-      <video src="media/bg/flow-loop.mp4?v=2" poster="media/bg/flow-loop.jpg?v=2" autoplay loop playsinline muted preload="metadata"></video>
+      <video src="media/bg/flow-loop.mp4?v=3" poster="media/bg/flow-loop.jpg?v=3" autoplay loop playsinline muted preload="metadata"></video>
       <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
       <div class="hud t"><span>FL2VA · 8 STEPS</span><span id="tc">00:00:00:00</span></div>
       <div class="hud b"><span class="bar"><i></i></span><span>1920×1080</span></div>
@@ -601,7 +601,7 @@ fetch("data/cases.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>
     const img=document.createElement("img");img.src=c.poster||"";img.alt="";b.appendChild(img);
     const t=document.createElement("span");t.textContent=c.title;b.appendChild(t);
     const e=document.createElement("em");e.textContent=c.tag||("CASE "+String(i+1).padStart(2,"0"));b.appendChild(e);
-    b.addEventListener("click",()=>selectCase(i));strip.appendChild(b);
+    b.addEventListener("click",()=>{cv.muted=false;cpMute.textContent="🔊";selectCase(i);});strip.appendChild(b);
   });
   selectCase(0);
 }).catch(()=>{});
