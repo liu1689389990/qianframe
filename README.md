@@ -1,6 +1,8 @@
-# 幕成 MUCHENG — AI 剧集自动流水线官网
+# 幕成 MUCHENG — 漫剧与商业广告工作台官网
 
-静态站点，部署于 GitHub Pages：https://liu1689389990.github.io/qianframe/
+[GitHub 官网](https://liu1689389990.github.io/qianframe/) · [下载 1.0.40](https://github.com/liu1689389990/qianframe/releases/tag/v1.0.40)
+
+本版新增商业广告和封面工坊。三套专用 Skill 负责行业策划、广告分镜和系列封面。支持 11 个预置行业及自定义业务、8 套视觉风格、6 种封面画幅，保留原有漫剧制作与 AI 剪辑。
 
 站点代码采用 [MIT 许可](LICENSE)。桌面应用的使用与授权说明见应用内的会员中心。
 
