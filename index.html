@@ -1,10 +1,10 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>幕成 · AI 剧集自动流水线</title>
-<meta name="description" content="幕成（MUCHENG）：从剧本、分镜、资产到云端生成、自动质检与成片拼接的一站式 AI 剧集流水线。导演级转场设计，跨段连续性门禁，Windows 桌面版免费下载。">
+<meta name="description" content="幕成（MUCHENG）：从剧本、分镜、资产到云端生成、自动质检与 AI 剪辑的一站式 AI 剧集流水线。导演级转场设计，跨段连续性门禁，Windows 桌面版免费下载。">
 <meta property="og:title" content="幕成 · AI 剧集自动流水线">
 <meta property="og:description" content="把剧本变成成片，交给幕成。AI 剧集全流程自动流水线，Windows 桌面版下载。">
 <meta property="og:type" content="website">
@@ -307,10 +307,53 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
 .p-note{margin-top:14px;font-size:12px;color:var(--dim);line-height:1.9}
 @media(max-width:980px){.plans{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.plans{grid-template-columns:1fr}}
+/* Download and release notes */
+.release-line{display:flex;gap:18px;align-items:baseline;border-top:1px solid var(--line);padding:18px 0 24px;color:var(--mut);line-height:1.8;font-size:14px}
+.release-line span{color:var(--cyn);font-weight:700;white-space:nowrap}
+.dl>div{min-width:0}
+.dl-spec{margin-top:0}
+.dl-spec b{overflow-wrap:anywhere}
+.release-list{list-style:none;margin:30px 0 0;padding:0;font-size:14px;line-height:1.7;color:var(--mut)}
+.release-list li{padding:15px 0;border-top:1px solid var(--line)}
+.release-list b{display:block;font-size:15px;font-weight:600;color:var(--paper);margin-bottom:3px}
+.release-links{display:flex;gap:12px 18px;justify-content:space-between;align-items:center;flex-wrap:wrap;margin:18px 0 22px;font-size:13px;color:var(--mut)}
+.release-links a,.verify-files button{color:var(--cyn)}
+.release-links a:hover,.dl-note a:hover{text-decoration:underline}
+.verify-files{border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.verify-files summary{cursor:pointer;padding:16px 0 4px}
+.verify-files summary span{margin-left:4px;font:12px var(--mono);letter-spacing:.08em}
+.verify-files .sha{display:grid;gap:8px;grid-template-columns:56px minmax(0,1fr) 58px;align-items:center;margin:10px 0 0;color:var(--paper)}
+.verify-files code{font:12px/1.65 var(--mono);overflow-wrap:anywhere;user-select:all}
+.verify-files button{cursor:pointer;border:1px solid var(--line2);border-radius:3px;padding:6px 2px;background:none;font:12px var(--sans)}
+.verify-files button:hover{border-color:currentColor}
+.dl-note{font-size:13px;color:var(--mut)}
+.dl-note p+p{margin-top:10px}
+.dl-note b{color:var(--paper)}
+.dl-note code{overflow-wrap:anywhere}
+#download{scroll-margin-top:48px}
+@media(max-width:960px) and (min-width:641px){.release-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+@media(max-width:640px){
+  .release-line{display:block}.release-line span{display:block;margin-bottom:4px}
+  .dl{display:flex;flex-direction:column;padding:22px 18px;gap:0}
+  .dl>div{display:contents}
+  .dl-ver strong{font-size:42px}
+  .dl-actions{display:grid;grid-template-columns:1fr;gap:10px;margin-top:22px}
+  .release-list{order:2}.dl-spec{order:1;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:20px}
+  .dl-spec span{letter-spacing:.06em}.dl-spec b{font-size:12.5px}
+  .dl-note{order:4}.verify-files{order:3}
+  .release-links{margin:18px 0 4px}
+  .dl-spec div:nth-child(odd){padding-left:0}
+  .dl-actions a{width:100%;padding-left:8px;padding-right:8px}
+  .release-list{margin-top:15px;font-size:13px}.release-list li{padding:10px 0}
+  .release-links{font-size:12.5px}.verify-files .sha{grid-template-columns:1fr 62px;padding:10px}
+  .verify-files code{grid-column:1/3;grid-row:2}
+  .verify-files .sha b{grid-column:1;grid-row:1}.verify-files button{grid-column:2;grid-row:1}
+}
 </style>
+<noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"SoftwareApplication","name":"幕成","alternateName":"MUCHENG","applicationCategory":"MultimediaApplication","operatingSystem":"Windows","inLanguage":"zh-CN","url":"https://liu1689389990.github.io/qianframe/","description":"从剧本、分镜、资产到云端生成、自动质检与成片拼接的一站式 AI 剧集流水线。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"Windows 桌面版免费下载"}},
+{"@type":"SoftwareApplication","name":"幕成","alternateName":"MUCHENG","applicationCategory":"MultimediaApplication","operatingSystem":"Windows 10 / 11 x64","softwareVersion":"1.0.39-replica","downloadUrl":"https://github.com/liu1689389990/qianframe/releases/download/v1.0.39/mucheng-setup-1.0.39.exe","inLanguage":"zh-CN","url":"https://liu1689389990.github.io/qianframe/","description":"从剧本、分镜、资产到云端生成、自动质检与 AI 剪辑的一站式 AI 剧集流水线。","offers":{"@type":"Offer","price":"0","priceCurrency":"CNY","description":"Windows 桌面版免费下载"}},
 {"@type":"Organization","name":"幕成","alternateName":"MUCHENG","url":"https://liu1689389990.github.io/qianframe/","logo":"https://liu1689389990.github.io/qianframe/favicon.ico"},
 {"@type":"WebSite","name":"幕成","alternateName":"MUCHENG","url":"https://liu1689389990.github.io/qianframe/"}]}
 </script>
@@ -333,24 +376,27 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
       <a href="#workflow"><i>04</i>工作流</a>
       <a href="#pricing"><i>05</i>会员</a>
       <a href="#download"><i>06</i>下载</a>
-      <a href="#activate"><i>07</i>激活</a>
-      <a href="#faq"><i>08</i>常见问题</a>
+      <a href="#deploy"><i>07</i>云电脑</a>
+      <a href="#activate"><i>08</i>开通</a>
+      <a href="#faq"><i>09</i>常见问题</a>
     </div>
-    <a class="btn btn-p btn-sm nav-cta" id="navVer" href="#download">下载 v1.0.3-replica</a>
+    <a class="btn btn-p btn-sm nav-cta" id="navVer" href="#download">下载 v1.0.39</a>
   </div>
 </header>
 
 <main>
 <section class="hero wrap" id="top">
   <div>
-    <div class="kicker"><span class="dot"></span><span id="heroVer">AI 剧集自动流水线 · v1.0.3-replica</span></div>
+    <div class="kicker"><span class="dot"></span><span id="heroVer">AI 剧集自动流水线 · v1.0.39</span></div>
     <h1>把剧本变成成片<br><em>交给幕成</em></h1>
-    <p class="lead">从剧本、导演级分镜、高质量资产，到云端生成、自动质检与成片拼接 —— 全流程自动化的 AI 剧集制作流水线。每一个环节都在掌控，每一段都经得起检验。</p>
+    <p class="lead">从剧本拆解、导演分镜到画面生成，在同一个工作台完成。剪辑时可以直接拼接，也可以先让 AI 排节奏、配音配乐，再逐帧调整，导出横屏或竖屏成片。</p>
     <div class="cta">
       <a class="btn btn-p btn-lg" href="#download">⬇ 免费下载 Windows 版</a>
+      <a class="btn btn-g btn-lg" href="#deploy">☁ 云电脑部署</a>
       <a class="btn btn-g btn-lg" href="#cases">看案例 →</a>
     </div>
-    <div class="meta">WINDOWS 10 / 11 · 64-BIT · 约 <b id="dl-size">290</b> MB · 内置自动更新</div>
+    <div style="margin-top:14px;font-size:13px;color:var(--mut)">没有显卡？<a href="#deploy" style="color:var(--cyn);text-decoration:underline">租云电脑部署</a> · 邀请码 <b style="color:var(--paper)">HXNTZ8</b>（仙宫云注册自动带入）</div>
+    <div class="meta">WINDOWS 10 / 11 · 64-BIT · 约 <b id="dl-size">76</b> MB · 安装版</div>
   </div>
   <div class="monitor rv rv-1">
     <div class="mon-top"><span class="dots"><i></i><i></i><i></i></span><span class="file">RENDER_PREVIEW / SHOT_012.mov</span><span class="live">● LIVE</span><button class="mon-btn" id="monToggle" aria-label="暂停" title="暂停">❚❚</button><button class="mon-btn" id="monMute" aria-label="静音" title="点击开启声音">🔇</button><button class="mon-btn" id="monWide" aria-label="放大" title="放大案例">⤢</button><button class="mon-btn" id="monFull" aria-label="全屏" title="全屏">⛶</button></div>
@@ -399,7 +445,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
         <div class="tl-step"><span class="tl-n">03</span><div class="tl-ic">🖼</div><b>资产</b><small>人物 · 场景 · 道具</small></div>
         <div class="tl-step"><span class="tl-n">04</span><div class="tl-ic">☁️</div><b>生成</b><small>云端 FL2VA 出片</small></div>
         <div class="tl-step"><span class="tl-n">05</span><div class="tl-ic">✅</div><b>质检</b><small>单段 + 跨段门禁</small></div>
-        <div class="tl-step"><span class="tl-n">06</span><div class="tl-ic">🎞</div><b>成片</b><small>自动拼接交付</small></div>
+        <div class="tl-step"><span class="tl-n">06</span><div class="tl-ic">🎞</div><b>成片</b><small>拼接与 AI 剪辑</small></div>
       </div>
     </div>
   </div>
@@ -407,14 +453,14 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
 
 <section class="sec" id="features">
   <div class="wrap">
-    <div class="sec-head rv"><span class="big-n">03</span><h2>为创作者设计的全流程能力</h2><p>不是单点工具，而是一条从剧本到成片的自动产线。</p></div>
+    <div class="sec-head rv"><span class="big-n">03</span><h2>为创作者设计的全流程能力</h2><p>从剧本到成片，在每一步预览结果，按需调整。</p></div>
     <div class="flist">
       <div class="frow rv"><span class="ix">壹</span><div><h3>导演级分镜</h3><span class="tag">CORE</span></div><p>180° 轴线与视线匹配、一镜一动作、情绪节奏；跨段支持匹配剪辑、动作承接、J/L-Cut 声音桥、情绪切入等导演式转场，拒绝“尾帧硬接首帧”的 AI 通病。<div class="axis-demo"><div class="ax"></div><span class="cam a">A</span><span class="cam b">B</span><span class="lbl">180° AXIS / EYE-LINE MATCH</span></div></p></div>
       <div class="frow rv"><span class="ix">贰</span><div><h3>高质量资产体系</h3><span class="tag">CONSISTENCY</span></div><p>人物多视角三视图、场景三宫格、跨段道具独立提取；参考图直接锁定视频模型，角色、场景、道具全程不漂移。</p></div>
       <div class="frow rv"><span class="ix">叁</span><div><h3>云端生成与二采</h3><span class="tag">CLOUD</span></div><p>FL2VA 官方加速 LoRA 8 步出片；“一键防崩脸”二采 + Latent 放大修复中远景面部；上一段成片尾帧自动接入运动上下文。</p></div>
       <div class="frow rv"><span class="ix">肆</span><div><h3>自动质检门禁</h3><span class="tag">GATE</span></div><p>语音 ASR 逐字比对、越轴与墨线检测、面部油腻、音画同步、跨段位置锚点 —— 不合格自动换种子重试。</p></div>
       <div class="frow rv"><span class="ix">伍</span><div><h3>Motion Context 接续</h3><span class="tag">CONTINUITY</span></div><p>自动截取上一段成片末尾 2 秒作参考，环境、光线、道具无缝承接；场景切换与时间跳转时智能跳过。</p></div>
-      <div class="frow rv"><span class="ix">陆</span><div><h3>激活与自动更新</h3><span class="tag">MAINTENANCE</span></div><p>激活码 + 微信号实名绑定，管理员确认后自动生效；每次打开检查更新，数据与项目完整保留。</p></div>
+      <div class="frow rv"><span class="ix">陆</span><div><h3>AI 自动剪辑</h3><span class="tag">EDIT</span></div><p>在「拼接成片」里分析镜头、预览剪辑点，再选择画幅、配音、配乐和音效。需要精修时，可逐帧调整切点，校正取景与曝光，导出后复核音画同步、响度和字幕。</p></div>
     </div>
   </div>
 </section>
@@ -428,7 +474,7 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
       <div class="fstep"><span class="n">03</span><b>资产生成</b><small>人物 / 场景 / 道具一键出图</small></div>
       <div class="fstep"><span class="n">04</span><b>云端生成</b><small>FL2VA 出片 + 可选二采防崩脸</small></div>
       <div class="fstep"><span class="n">05</span><b>自动质检</b><small>单段 + 跨段双门禁，不合格重试</small></div>
-      <div class="fstep"><span class="n">06</span><b>拼接成片</b><small>自动合并输出，随时复核</small></div>
+      <div class="fstep"><span class="n">06</span><b>剪辑成片</b><small>配音配乐、取景与成片复核</small></div>
     </div>
   </div>
 </section>
@@ -453,95 +499,124 @@ footer{border-top:1px solid var(--line);padding:34px 0 42px}
 
 <section class="sec" id="pricing" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><span class="big-n">05</span><h2>怎么买：会员 或 买断</h2><p>会员按「集」计费，出片走云端算力，不用自己配显卡；买断仍然是激活码，适合要本地部署、数据不离机的团队。</p></div>
+    <div class="sec-head rv"><span class="big-n">05</span><h2>怎么买：按时间开通</h2><p>注册即送 1 小时免费试用；到点后再开通会员，会员期内生成 / 导出 / 保存不限次数。</p></div>
     <div class="plans rv">
       <div class="plan">
         <div class="k">TRIAL</div>
-        <div class="n">¥0</div>
-        <ul><li>免费体验 1 集（720P 带水印）</li><li>完整流水线，和正式版同一套</li><li>先看效果再决定</li></ul>
-        <div class="go"><a class="btn btn-g btn-sm" href="#activate">申请体验</a></div>
+        <div class="n">¥0<small>/ 1 小时</small></div>
+        <ul><li>注册即送 1 小时，完整流水线</li><li>可先看界面、模板与出片流程</li><li>到点后需开通会员继续使用</li></ul>
+        <div class="go"><a class="btn btn-g btn-sm" href="#download">免费下载</a></div>
       </div>
       <div class="plan">
-        <div class="k">10 集包</div>
-        <div class="n">¥299<small>/ 10 集</small></div>
-        <ul><li>90 天内有效</li><li>1080P 无水印 · 可下载</li><li>折合 ¥29.9 / 集</li></ul>
-        <div class="go"><a class="btn btn-g btn-sm" href="#activate">购买</a></div>
+        <div class="k">月卡</div>
+        <div class="n">¥199<small>/ 月</small></div>
+        <ul><li>30 天，全功能解锁</li><li>生成 / 导出 / 保存不限制</li><li>一账号绑定一台电脑</li></ul>
+        <div class="go"><a class="btn btn-g btn-sm" href="#activate">开通月卡</a></div>
       </div>
       <div class="plan hot">
-        <div class="k">MONTHLY</div>
-        <div class="n">¥399<small>/ 月</small></div>
-        <ul><li>每月 15 集</li><li>优先排队</li><li>商用授权 · 可下载成片</li></ul>
-        <div class="go"><a class="btn btn-p btn-sm" href="#activate">开通月卡</a></div>
+        <div class="k">季卡</div>
+        <div class="n">¥499<small>/ 90 天</small></div>
+        <ul><li>折合 ¥166/月，省 16%</li><li>全功能解锁 · 优先支持</li><li>换电脑可解绑重登</li></ul>
+        <div class="go"><a class="btn btn-p btn-sm" href="#activate">开通季卡</a></div>
       </div>
       <div class="plan">
-        <div class="k">YEARLY / 买断</div>
-        <div class="n">¥2999<small>/ 年</small></div>
-        <ul><li>年卡：12 个月共 180 集</li><li>或一次性买断 ¥1999（激活码）</li><li>含 1 年更新</li></ul>
-        <div class="go"><a class="btn btn-g btn-sm" href="#activate">咨询</a></div>
+        <div class="k">年卡</div>
+        <div class="n">¥1499<small>/ 年</small></div>
+        <ul><li>折合 ¥125/月，省 37%</li><li>全功能解锁 · 含后续更新</li><li>项目数据始终在你自己机器上</li></ul>
+        <div class="go"><a class="btn btn-g btn-sm" href="#activate">开通年卡</a></div>
+      </div>
+      <div class="plan">
+        <div class="k">永久</div>
+        <div class="n">¥2999<small>/ 买断</small></div>
+        <ul><li>一次付费，永久使用</li><li>含后续版本更新</li><li>适合长期做片的团队</li></ul>
+        <div class="go"><a class="btn btn-g btn-sm" href="#activate">开通永久</a></div>
       </div>
     </div>
     <div class="p-note rv">
-      一集 = 成片 ≤ 3 分钟；超时长按 2 集计。会员出片走云端算力（仙宫云 / AutoDL），不占本地显卡；买断版在你自己机器上出片，需要 24G 以上显存。
-      未消耗的集数可退，已交付的成片不退；体验集免费，先把效果看明白再决定。
+      会员按时间开通，软件内可直接购买：选套餐 → 扫微信/支付宝收款码 → 卖家确认到账后自动开通。一个账号默认绑定一台电脑，换机器在后台解绑即可；项目、资产、成片始终保存在你自己的硬盘上，会员到期也不会删除。
     </div>
   </div>
 </section>
 
 <section class="sec" id="download">
   <div class="wrap">
-    <div class="sec-head rv"><span class="big-n">06</span><h2>下载幕成</h2><p>Windows 桌面版 · 安装后内置自动更新，始终跟随最新版本。</p></div>
-    <div class="alert rv"><b>打不开软件？</b>如果打开时提示“软件文件不完整或版本不匹配”（错误码 E108），是升级时旧文件没清干净，不是你的电脑问题，项目和激活都不会丢。<br><b>更新后项目/成片看不见？</b>文件没有被删掉，更新前会自动备份到数据目录的 <b>data\backup\src_…</b> 文件夹里；也可以到「设置 → 数据目录」点「找回旧项目」。<br>最简单的办法：<b>不用卸载</b>，直接下载安装程序覆盖安装一次；或者下载 联系管理员获取修复工具。</div>
+    <div class="sec-head rv"><span class="big-n">06</span><h2>下载幕成</h2><p>适用于 64 位 Windows 10 / 11。第一次使用推荐安装版，想自行管理程序目录可选免安装版。</p></div>
+    <div class="release-line"><span>本次更新</span>拼接和 AI 自动剪辑可分别设置默认成片目录，也能只为当前项目指定目录。</div>
     <div class="dl rv">
-      <div class="dl-ver"><small>WINDOWS DESKTOP</small><strong id="ver">v1.0.3-replica</strong><div class="sub">千幕成片，一次交付。<br>内置自动更新，项目与数据完整保留。</div></div>
+      <div class="dl-ver"><small>WINDOWS DESKTOP</small><strong id="ver">v1.0.39</strong>
+        <div class="sub" id="releaseDate">2026-12-28 发布</div>
+        <ul class="release-list"><li><b>逐帧精修</b>调整剪辑点、画幅和取景位置。</li><li><b>声音控制</b>自动配音、音乐卡点、音效和响度控制。</li><li><b>导出复核</b>查看历史版本，取回方案继续调整。</li></ul>
+      </div>
       <div>
         <div class="dl-spec">
-          <div><span>VERSION</span><b id="specVer">v1.0.3-replica</b></div>
-          <div><span>INSTALLER SIZE</span><b id="size">30.6 MB</b></div>
-          <div><span>PORTABLE ZIP</span><b id="zipSize">45.4 MB</b></div>
-          <div><span>CONTACT</span><b>微信 li234liu · QQ 1689389990</b></div>
+          <div><span>VERSION</span><b id="specVer">v1.0.39-replica</b></div>
+          <div><span>INSTALLER SIZE</span><b id="size">76.3 MB</b></div>
+          <div><span>PORTABLE ZIP</span><b id="zipSize">112.7 MB</b></div>
+          <div><span>CONTACT</span><b>微信 a1205949296</b></div>
         </div>
         <div class="dl-actions">
-          <a class="btn btn-p btn-lg" id="dlBtn" href="https://mucheng-site.app.workbuddy.host/download/mucheng-setup-1.0.3.exe?sharecode=WEOJK7K2YO" download="">⬇ 下载安装程序</a>
-          <a class="btn btn-g btn-lg" id="dlZipBtn" href="https://mucheng-site.app.workbuddy.host/download/mucheng-portable-1.0.3.zip?sharecode=WEOJK7K2YO" download="">免安装版 zip</a>
+          <a class="btn btn-p btn-lg" id="dlBtn" href="https://github.com/liu1689389990/qianframe/releases/download/v1.0.39/mucheng-setup-1.0.39.exe" download="">↓ 下载安装版</a>
+          <a class="btn btn-g btn-lg" id="dlZipBtn" href="https://github.com/liu1689389990/qianframe/releases/download/v1.0.39/mucheng-portable-1.0.39.zip" download="">免安装版 ZIP</a>
           <a class="btn btn-g btn-lg" href="#activate">激活指南</a>
         </div>
-        <div class="sha"><b>SHA-256</b><span id="sha">c49eab1242bb1bbbc5b8704f796b5277a8f494abea05888f2a3854279057bc38</span></div>
-        <div class="dl-note"><b>安装说明：</b>双击运行安装程序，默认装到 <b>C:\Program Files\MuchEngStudio</b>，可自选目录；装过老版本会覆盖升级，项目、设置、激活状态保留。首次启动输入激活码与微信号，加微信 <b>li234liu</b> 私信激活。<br><b>免安装版：</b>解压 zip 后运行 <b>幕成Studio.exe</b>（Mac 双击「启动Mac.command」）。<br><b>下载线路：</b>本站直连下载；如果下载中断，重新点一次按钮即可续传。</div>
+        <div class="release-links"><span>GitHub Releases 下载</span><a id="alternate" href="https://live.xinyuchatai.com/#download">切换到主站下载 ↗</a></div>
+        <details class="verify-files"><summary>校验下载文件 <span>SHA-256</span></summary>
+          <div class="sha"><b>安装版</b><code id="sha">3457acedab3e85585e9382ff19f1d421616e16eb208842fea5fd4e4756a96cfe</code><button type="button" data-digest="sha" aria-label="复制安装版校验值">复制</button></div>
+          <div class="sha"><b>免安装版</b><code id="zipSha">5b726e7525475ba52361d82694e1e54f39e985be19f80f7085bf50bbad70e8a0</code><button type="button" data-digest="zipSha" aria-label="复制免安装版校验值">复制</button></div>
+        </details>
+        <div class="dl-note">
+          <p><b>安装与升级</b>　先保存项目并退出旧版。升级前请备份数据，再运行安装程序。免安装版请完整解压到可写目录，双击 <b>幕成Studio.exe</b>，避免覆盖原有 data 文件夹。</p>
+          <p><b>剪辑环境</b>　视频分析和导出需要 <a href="https://ffmpeg.org/download.html" target="_blank" rel="noopener noreferrer">FFmpeg 与 FFprobe</a>。请把两个程序放入 <code>C:\ffmpeg\bin</code> 或加入系统 PATH，再重启工作室。自动配音使用已安装的 Windows 语音。</p>
+          <p><b>找回项目</b>　若新版中看不到原有项目，请先在「设置 → 数据目录」确认正在使用的文件夹。</p>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
+<section class="sec" id="deploy" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="big-n">07</span><h2>租云电脑，直接部署</h2><p>不会自己装显卡也能用：用邀请码注册仙宫云，回软件里点一下「一键开通」，H3 运行环境自动装好。</p></div>
+    <div class="act-grid">
+      <div class="act rv"><div class="step">壹</div><div class="big">☁️</div><h4>注册仙宫云（邀请码 HXNTZ8）</h4><p>先点「打开注册链接」，<b>邀请码 HXNTZ8</b> 会自动带入；也可以注册登录后点「打开镜像并部署」直接用我们的镜像。新用户送 8 元体验金，实名后按秒租 48G 显卡。</p><div class="go"><a class="btn btn-p btn-sm" href="https://www.xiangongyun.com/register/HXNTZ8" target="_blank" rel="noopener noreferrer">打开注册链接 ↗</a><a class="btn btn-g btn-sm" href="https://www.xiangongyun.com/image/detail/90bb21cf-723b-4059-b064-7f04b8b70976?r=HXNTZ8" target="_blank" rel="noopener noreferrer">打开镜像并部署 ↗</a></div><div class="wechat" onclick="copyInvite(this)" title="点击复制邀请码">✚ 邀请码 HXNTZ8（点此复制）</div></div>
+      <div class="act rv rv-1"><div class="step">贰</div><div class="big">🔑</div><h4>把访问令牌填进幕成</h4><p>在仙宫云「账号管理 → 访问令牌」新建并复制；打开幕成 Studio「设置 → 出片通道 → 仙宫云」粘贴保存。会员账号注册不需要邀请码。</p></div>
+      <div class="act rv rv-2"><div class="step">叁</div><div class="big">🚀</div><h4>一键开通</h4><p>回幕成 Studio 点「一键开通（自动装机）」，自动开 48G 机器并装好 H3，不用在仙宫云搜索镜像或工作流；约 25–40 分钟，以后关机保留环境，再开只要 1–2 分钟。</p></div>
+    </div>
+    <div class="p-note rv"><b>镜像已设为公开：</b>点「打开镜像并部署」，登录/注册后点「立即部署」，选 48G 显卡即可（邀请码会自动带入）。轻量版镜像首次开机需按镜像内说明下载约 45GB 模型（约 30 分钟，只做一次）；想全自动装好 H3，回软件点「一键开通」。</div>
+    <div class="p-note rv">算力由仙宫云按量计费，幕成不赚差价；通过上面的邀请码注册/充值，我们会从平台拿到少量返佣。报错或装机卡住，加客服微信 a1205949296。</div>
+    <div class="p-note rv">首次打开软件，在「设置 → 接口与模型」里填好剧本分析 LLM 和图片生成 API（卡片内可点「去开通」注册充值）；视频出片走云电脑或积分，不占本地显卡。</div>
+  </div>
+</section>
+
 <section class="sec" id="activate" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><span class="big-n">07</span><h2>三步完成激活</h2><p>激活一次，主软件与小游戏同时生效。</p></div>
+    <div class="sec-head rv"><span class="big-n">08</span><h2>三步开通会员</h2><p>注册、登录、选套餐，到账自动开通。</p></div>
     <div class="act-grid">
-      <div class="act rv"><div class="step">壹</div><div class="big">💳</div><h4>填写激活码</h4><p>在激活窗口输入激活码，并填写你的微信号（用于管理员确认与账号管理）。</p></div>
-      <div class="act rv rv-1"><div class="step">贰</div><div class="big">💬</div><h4>私信管理员</h4><p>添加管理员微信，把激活码发过去，说明申请激活。确认通过后立即生效。</p><div class="wechat" onclick="copyWx(this)" title="点击复制微信号">✚ li234liu</div><div class="wechat qq" onclick="copyQQ(this)" title="点击复制QQ号">QQ 1689389990</div></div>
-      <div class="act rv rv-2"><div class="step">叁</div><div class="big">🚀</div><h4>自动进入</h4><p>管理员确认后，软件自动完成绑定并进入主界面；小游戏窗口同样自动放行。</p></div>
+      <div class="act rv"><div class="step">壹</div><div class="big">💳</div><h4>注册账号</h4><p>打开幕成 Studio，点「没有账号？注册一个」，填账号和密码即可；会员账号不需要邀请码（云电脑邀请码见上方）。</p></div>
+      <div class="act rv rv-1"><div class="step">贰</div><div class="big">💬</div><h4>选套餐付款</h4><p>登录后在软件内的会员中心选月卡 / 季卡 / 年卡，扫微信或支付宝收款码付款。</p><div class="wechat" onclick="copyWx(this)" title="点击复制微信号">✚ a1205949296</div></div>
+      <div class="act rv rv-2"><div class="step">叁</div><div class="big">🚀</div><h4>自动开通</h4><p>卖家在后台点「确认到账」，几秒内会员自动生效，生成与导出立刻解锁。</p></div>
     </div>
   </div>
 </section>
 
 <section class="sec" id="faq" style="padding-top:20px">
   <div class="wrap">
-    <div class="sec-head rv"><span class="big-n">08</span><h2>常见问题</h2></div>
+    <div class="sec-head rv"><span class="big-n">09</span><h2>常见问题</h2></div>
     <div class="faq rv">
       <details open><summary data-n="01">我的电脑需要什么配置？</summary><div class="a">Windows 10 / 11 64 位系统，8GB 以上内存即可流畅使用。视频生成在云端算力（仙宫云 / AutoDL）执行，本地只负责流程编排、资产管理与成片回传，不占用本地显卡。</div></details>
-      <details><summary data-n="02">如何获取激活码？如何激活？</summary><div class="a">联系管理员获取激活码。打开软件后在激活窗口输入激活码并填写你的微信号，然后加微信 <b>li234liu</b> 私信激活。管理员确认后自动生效。</div></details>
-      <details><summary data-n="03">我的项目和数据会丢吗？更新会影响吗？</summary><div class="a">不会。所有项目、资产、分镜与成片都保存在本地项目目录；安装程序升级只替换程序文件，不覆盖 data 目录；在线更新同样只替换程序文件。</div></details>
-      <details><summary data-n="04">云端生成需要另外付费吗？</summary><div class="a">软件本身通过激活码授权；云端算力（仙宫云 / AutoDL）的消耗由部署方统一管理，具体额度与计费请咨询管理员。</div></details>
-      <details><summary data-n="05">更新安全吗？</summary><div class="a">更新只替换程序文件，你的项目、设置与素材都不会被动到。</div></details>
+      <details><summary data-n="02">怎么开通会员？</summary><div class="a">不需要激活码。打开软件注册账号（任意 2–32 位字符），登录后在会员中心选套餐，扫码付款，卖家确认后自动开通。<b>a1205949296</b> 私信激活。管理员确认后自动生效。</div></details>
+      <details><summary data-n="03">升级时怎样保留项目？</summary><div class="a">先确认数据目录并做好备份。安装版升级会更新程序和内置模板，保留原有项目和自定义卡。使用免安装版时，请解压到新目录，再在设置中选回已有数据目录。</div></details>
+      <details><summary data-n="04">云端生成需要另外付费吗？</summary><div class="a">软件通过会员账号授权。租云电脑（仙宫云）按秒由平台计费，用邀请码 HXNTZ8 注册新用户送 8 元；积分模式在软件内选「用积分」按出片扣积分，当前积分通道额度以软件内显示为准。</div></details>
+      <details><summary data-n="05">拼接和 AI 剪辑的成片可以分开保存吗？</summary><div class="a">可以。在工作台第 5 步「拼接成片」中打开成片目录设置，分别为两种方式选择默认文件夹。单个项目也可以指定单独的成片目录。</div></details>
     </div>
   </div>
 </section>
 </main>
 
-<footer><div class="wrap foot"><span>© 2026 幕成 MUCHENG · AI 剧集自动流水线</span><span class="sp"></span><span>激活微信：<a href="#" onclick="copyWx2();return false;">li234liu</a> · QQ：<a href="#" onclick="copyQQ2();return false;">1689389990</a></span><a href="#top">回到顶部 ↑</a></div></footer>
+<footer><div class="wrap foot"><span>© 2026 幕成 MUCHENG · AI 剧集自动流水线</span><span class="sp"></span><span>客服微信：<a href="#" onclick="copyWx2();return false;">a1205949296</a></span><a href="#top">回到顶部 ↑</a></div></footer>
 <script>
 const $=s=>document.querySelector(s);
-const BASE="https://mucheng-site.app.workbuddy.host/download"
-const SHARECODE="?sharecode=WEOJK7K2YO";
+const releaseSite="github";
 
 /* menu */
 $("#burger").addEventListener("click",()=>$("#navLinks").classList.toggle("open"));
@@ -577,10 +652,9 @@ setInterval(()=>{if(!monPlaying)return;f=(f+1)%3600;
 window.addEventListener("scroll",()=>{const h=document.documentElement.scrollHeight-innerHeight;$("#prog").style.width=(h>0?scrollY/h*100:0)+"%";},{passive:true});
 
 /* copy wechat */
-function copyWx(el){navigator.clipboard&&navigator.clipboard.writeText("li234liu").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
-function copyWx2(){navigator.clipboard&&navigator.clipboard.writeText("li234liu");return false;}
-function copyQQ(el){navigator.clipboard&&navigator.clipboard.writeText("1689389990").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
-function copyQQ2(){navigator.clipboard&&navigator.clipboard.writeText("1689389990");return false;}
+function copyInvite(el){navigator.clipboard&&navigator.clipboard.writeText("HXNTZ8").then(()=>{const t=el.textContent;el.textContent="已复制邀请码 HXNTZ8 ✓";setTimeout(()=>el.textContent=t,1600);});}
+function copyWx(el){navigator.clipboard&&navigator.clipboard.writeText("a1205949296").then(()=>{const t=el.textContent;el.textContent="已复制 ✓";setTimeout(()=>el.textContent=t,1600);});}
+function copyWx2(){navigator.clipboard&&navigator.clipboard.writeText("a1205949296");return false;}
 
 /* case player: data/cases.json drives the strip and the player */
 const cv=$("#caseVideo"), cpBig=$("#cpBig"), cpToggle=$("#cpToggle"), cpSeek=$("#cpSeek"), cpTime=$("#cpTime"), cpMute=$("#cpMute"), cpFull=$("#cpFull"), strip=$("#caseStrip");
@@ -634,22 +708,46 @@ fetch("data/cases.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(d=>
   selectCase(0);
 }).catch(()=>{});
 
-/* installer metadata (falls back to the inline values if unavailable) */
+/* Keep the baked-in links if the metadata is missing, stale or malformed. */
 fetch("download/installer.json",{cache:"no-store"})
  .then(r=>r.ok?r.json():null)
  .then(d=>{
-   if(!d)return;
-   const v="v"+d.version;
-   $("#ver").textContent=v; $("#specVer").textContent=v; $("#navVer").textContent="下载 "+v;
+   if(!d || !/^\d+\.\d+\.\d+(-replica)?$/.test(d.version))return;
+   const parts=v=>v.replace(/^v/,"").split("-")[0].split(".").map(Number);
+   const a=parts(d.version), b=parts($("#ver").textContent);
+   const first=a.findIndex((n,i)=>n!==b[i]);
+   if(first!==-1 && a[first]<b[first])return;
+   const gh=releaseSite==="github", v="v"+a.join(".");
+   if(![d.installer_sha256,d.sha256].every(h=>/^[a-f0-9]{64}$/i.test(h)))return;
+   if(![d.installer_size_mb,d.size_mb].every(n=>Number.isFinite(n)&&n>0))return;
+   const base=gh ? "https://github.com/liu1689389990/qianframe/releases/download/"+v+"/" : "/download/";
+   if(!/^[a-zA-Z0-9_.-]+\.exe$/.test(d.installer_file)||!/^[a-zA-Z0-9_.-]+\.zip$/.test(d.file))return;
+   const suffix=gh ? "" : "?v="+encodeURIComponent(d.version)+"&b="+encodeURIComponent(d.build||"");
+   $("#dlBtn").href=base+encodeURIComponent(d.installer_file)+suffix;
+   $("#dlZipBtn").href=base+encodeURIComponent(d.file)+suffix;
+   $("#ver").textContent=v; $("#specVer").textContent="v"+d.version; $("#navVer").textContent="下载 "+v;
    $("#heroVer").textContent="AI 剧集自动流水线 · "+v;
-   const sz=d.installer_size_mb||d.size_mb; if(sz){$("#size").textContent=sz+" MB";$("#dl-size").textContent=Math.round(sz);}
-   if(d.size_mb)$("#zipSize").textContent=d.size_mb+" MB";
-   if(d.installer_file)$("#dlBtn").href=BASE+"/"+encodeURIComponent(d.installer_file)+SHARECODE;
-   else $("#dlBtn").href=BASE+"/H3StudioSetup.exe"+SHARECODE;
-   if(d.file)$("#dlZipBtn").href=BASE+"/"+encodeURIComponent(d.file)+SHARECODE;
-   else $("#dlZipBtn").href=BASE+"/H3StudioPortable.zip"+SHARECODE;
-   const sha=d.installer_sha256||d.sha256; if(sha)$("#sha").textContent=sha;
+   $("#size").textContent=d.installer_size_mb.toFixed(1)+" MB";
+   $("#dl-size").textContent=Math.round(d.installer_size_mb);
+   $("#zipSize").textContent=d.size_mb.toFixed(1)+" MB";
+   $("#sha").textContent=d.installer_sha256;
+   $("#zipSha").textContent=d.sha256;
+   if(/^\d{4}-\d{2}-\d{2}/.test(d.built_at||""))$("#releaseDate").textContent=d.built_at.slice(0,10)+" 发布";
  }).catch(()=>{});
+document.querySelectorAll("[data-digest]").forEach(button=>{
+  button.addEventListener("click",async()=>{
+    const text=document.getElementById(button.dataset.digest);
+    try{
+      await navigator.clipboard.writeText(text.textContent);
+      button.textContent="已复制";
+    }catch{
+      const range=document.createRange();range.selectNodeContents(text);
+      const selection=window.getSelection();selection.removeAllRanges();selection.addRange(range);
+      button.textContent="已选中";
+    }
+    setTimeout(()=>{button.textContent="复制"},1700);
+  });
+});
 </script>
 </body>
 </html>

@@ -1,1 +1,17 @@
-{"version":"1.0.3-replica","size_mb":45.4,"file":"mucheng-portable-1.0.3.zip","sha256":"b7e3c7053a03579059afffea0c65d1db9887085ed3bf9f2b8ad01f1f8deaf8c7","installer_file":"mucheng-setup-1.0.3.exe","installer_size_mb":30.6,"installer_sha256":"c49eab1242bb1bbbc5b8704f796b5277a8f494abea05888f2a3854279057bc38","published_at":"2026-12-08 06:13:00"}
+{
+  "version": "1.0.39-replica",
+  "installer_file": "mucheng-setup-1.0.39.exe",
+  "installer_size_mb": 76.3,
+  "installer_bytes": 80030781,
+  "installer_sha256": "3457acedab3e85585e9382ff19f1d421616e16eb208842fea5fd4e4756a96cfe",
+  "file": "mucheng-portable-1.0.39.zip",
+  "size_mb": 112.7,
+  "bytes": 118134661,
+  "sha256": "5b726e7525475ba52361d82694e1e54f39e985be19f80f7085bf50bbad70e8a0",
+  "built_at": "2026-12-28 19:04",
+  "build": "30315e7",
+  "installer_url": "https://github.com/liu1689389990/qianframe/releases/download/v1.0.39/mucheng-setup-1.0.39.exe",
+  "portable_url": "https://github.com/liu1689389990/qianframe/releases/download/v1.0.39/mucheng-portable-1.0.39.zip",
+  "tag": "v1.0.39",
+  "published_at": "2026-12-28 19:04:34"
+}
